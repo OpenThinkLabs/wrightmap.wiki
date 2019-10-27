@@ -1,5 +1,16 @@
 Debugging https://github.com/david-ti/wrightmap/pull/7/commits/f954a053f950baffd5328d9171d99f41e982c5f5
 
+
+print(formatC(1:nI, digits = 1, format = "d", flag = "0"))
+
+>  [1] "01" "02" "03" "04" "05" "06" "07" "08" "09" "10" "11" "12" "13" "14" "15" "16" "17" "18" "19" "20"
+
+print(rep(formatC(1:nI, digits = 1, format = "d", flag = "0"), nL))
+
+ [1] "01" "02" "03" "04" "05" "06" "07" "08" "09" "10" "11" "12" "13" "14" "15" "16" "17" "18" "19" "20" "01" "02"
+[23] "03" "04" "05" "06" "07" "08" "09" "10" "11" "12" "13" "14" "15" "16" "17" "18" "19" "20"
+
+item.labels <- matrix(rep(formatC(1:nI, digits = 1, format = "d", flag = "0"), nL), ncol = nL)
 print(item.labels)
 
 >       [,1] [,2]
@@ -24,6 +35,3 @@ print(item.labels)
 > [19,] "19" "19"
 > [20,] "20" "20"
 
-print(formatC(1:nI, digits = 1, format = "d", flag = "0"))
-
->  [1] "01" "02" "03" "04" "05" "06" "07" "08" "09" "10" "11" "12" "13" "14" "15" "16" "17" "18" "19" "20"
